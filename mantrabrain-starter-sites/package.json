@@ -1,0 +1,14 @@
+{
+  "name": "mantrio",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "build": "node resources/build.mjs",
+    "watch": "node resources/build.mjs --watch",
+    "pot": "php -d memory_limit=1G \"$(command -v wp)\" i18n make-pot . languages/mantrabrain-starter-sites.pot --slug=mantrabrain-starter-sites --domain=mantrabrain-starter-sites --exclude=node_modules,resources,docs,tests"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "lucide-static": "^0.468.0"
+  }
+}
